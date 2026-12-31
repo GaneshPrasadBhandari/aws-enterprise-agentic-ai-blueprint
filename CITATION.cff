@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "If you use this blueprint, please cite it as below."
+title: "Production Agentic AI on AWS, Part 1: Foundation and AI Gateway"
+type: report
+authors:
+  - family-names: Bhandari
+    given-names: Ganesh Prasad
+    orcid: "https://orcid.org/0009-0002-7308-4279"
+    affiliation: "Tata Consultancy Services; AIInovateHub"
+date-released: 2026-12-31
+license: CC-BY-4.0
+url: "https://youtu.be/ygtli-0TeOY"
+keywords:
+  - agentic AI
+  - enterprise AI platform
+  - Amazon Bedrock
+  - Bedrock AgentCore
+  - AI gateway
+  - policy as code
+  - AI governance
