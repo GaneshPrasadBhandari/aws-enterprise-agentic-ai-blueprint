@@ -4,6 +4,7 @@
 
 [![YouTube Part 1](https://img.shields.io/badge/YouTube-Part%201%20(Dec%2031%2C%202026)-red?logo=youtube)](https://youtu.be/ygtli-0TeOY)
 [![Series intro](https://img.shields.io/badge/YouTube-Series%20intro-red?logo=youtube)](https://youtu.be/7ppbihCsKl4)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25816849.svg)](https://doi.org/10.5281/zenodo.25816849)
 [![White paper](https://img.shields.io/badge/White%20paper-PDF-blue)](docs/Production-Agentic-AI-on-AWS-Part-1-Whitepaper.pdf)
 [![License: CC BY 4.0](https://img.shields.io/badge/License-CC%20BY%204.0-lightgrey.svg)](LICENSE)
 ![Status: designed](https://img.shields.io/badge/status-designed%20(blueprint)-orange)
@@ -15,7 +16,7 @@
 
 ## 📌 Cite this work
 
-Bhandari, G. P. (2026). *Production Agentic AI on AWS, Part 1: Foundation and AI Gateway* (white paper). Zenodo. DOI to be added on publication.
+Bhandari, G. P. (2026). *Production Agentic AI on AWS, Part 1: Foundation and AI Gateway* (white paper). Zenodo. https://doi.org/10.5281/zenodo.25816849
 
 See [`CITATION.cff`](CITATION.cff).
 
